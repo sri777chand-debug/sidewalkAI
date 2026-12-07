@@ -1,0 +1,24 @@
+# Sidewalk AI Custom Hazard Dataset Configuration (Ultralytics YOLO Format)
+#
+# Place training images in:   ../dataset/images/train/
+# Place validation images in: ../dataset/images/val/
+# Place test images in:       ../dataset/images/test/
+# Place YOLO .txt labels in:  ../dataset/labels/{train,val,test}/
+#
+# Label format per line (normalized 0..1):
+#   <class_id> <x_center> <y_center> <width> <height>
+
+path: ../dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 6
+names:
+  0: parked_motorcycle_scooter
+  1: open_manhole
+  2: broken_sidewalk
+  3: construction_barrier
+  4: roadside_obstacle
+  5: pedestrian_path_obstacle
+

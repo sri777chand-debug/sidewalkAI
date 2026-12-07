@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model weights & large artifacts (keep directory structure)
+models/pretrained/*.pt
+models/trained/*.pt
+models/exported/*.onnx
+models/exported/*.tflite
+*.pt
+*.onnx
+*.engine
+
+# Dataset images & labels (keep directory structure)
+dataset/images/train/*
+dataset/images/val/*
+dataset/images/test/*
+dataset/labels/train/*
+dataset/labels/val/*
+dataset/labels/test/*
+!dataset/**/.gitkeep
+!models/**/.gitkeep
+
+# Training & evaluation outputs
+runs/
+training/runs/
+training/results/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

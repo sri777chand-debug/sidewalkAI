@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# React Native / Expo
+node_modules/
+.expo/
+dist/
+build/
+.android/
+.ios/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

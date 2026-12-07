@@ -1,0 +1,21 @@
+# Core Deep Learning & YOLO
+ultralytics>=8.3.0
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Computer Vision & Array Processing
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.3.0
+
+# ONNX Export & Desktop Inference Verification
+onnx>=1.15.0
+onnxslim>=0.1.82
+onnxruntime>=1.17.0
+
+# Desktop Text-to-Speech (Testing Only - Android uses native TTS)
+pyttsx3>=2.90
+
+# Configuration & Testing
+PyYAML>=6.0
+pytest>=7.4.0
+
